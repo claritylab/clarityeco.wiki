@@ -1,0 +1,1 @@
+Description and directions of how to integrate ClarityEco services into other applications
